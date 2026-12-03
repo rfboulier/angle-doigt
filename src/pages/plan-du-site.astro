@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+
+const pages = [
+  'Accueil', 'Spectacles en tournée', 'Calendrier', 'Actualités',
+  'Équipe (association)', 'Dossiers de presse et fiches techniques',
+  'Presse', 'Sites amis', 'Contact et Facebook', 'Mentions légales',
+];
+---
+<Base title="Plan du site | Angle Doigt">
+  <h1>Plan du site</h1>
+  <ul>{pages.map((page) => <li>{page}</li>)}</ul>
+</Base>

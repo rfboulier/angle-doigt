@@ -1,0 +1,46 @@
+:root {
+  --paper: #f4efe4;
+  --pencil: #3b3a38;
+  --pencil-light: #75716a;
+  --title-font: 'Caveat', cursive;
+  --text-font: 'Atkinson Hyperlegible', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--pencil);
+  font: 1.125rem/1.6 var(--text-font);
+}
+
+header, main, footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+h1, h2, .site-name { font-family: var(--title-font); line-height: 1.1; }
+h1 { font-size: 2.75rem; }
+h2 { font-size: 2rem; }
+a { color: inherit; text-underline-offset: 0.2em; }
+
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+.site-name { font-size: 2rem; text-decoration: none; }
+
+.drawing-slot {
+  border: 2px dashed var(--pencil-light);
+  border-radius: 1rem;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--pencil-light);
+}
+
+dt { font-weight: 700; }
+dd { margin: 0 0 0.75rem; }
+footer { color: var(--pencil-light); font-size: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

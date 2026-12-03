@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// Sources : ancien site (résumé), page Capellia (âge, durée, distribution).
+// Tout est à valider par Serge Boulier.
+const show = {
+  title: 'Bynocchio de Mergerac',
+  summary:
+    'Un prince né sans nez est abandonné dans les bois et part à la recherche de son appendice. L’histoire est racontée dans un atelier de menuiserie.',
+  facts: [
+    ['Création', '1994'],
+    ['Âge', 'À partir de 4 ans'],
+    ['Durée', '45 minutes'],
+    ['Écriture et mise en scène', 'Serge Boulier'],
+    ['Interprétation', 'Nathalie Martin et Serge Boulier (à confirmer)'],
+  ],
+  todo: ['Photos et crédits', 'Vidéo', 'Fiche technique', 'Presse'],
+};
+---
+<Base title={`${show.title} | Angle Doigt`}>
+  <h1>{show.title}</h1>
+  <div class="drawing-slot">Photo ou dessin (à compléter)</div>
+  <p>{show.summary}</p>
+  <dl>
+    {show.facts.map(([label, value]) => (<><dt>{label}</dt><dd>{value}</dd></>))}
+  </dl>
+  {show.todo.map((section) => (<><h2>{section}</h2><p>À compléter</p></>))}
+</Base>
