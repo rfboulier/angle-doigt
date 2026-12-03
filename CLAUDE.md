@@ -55,3 +55,6 @@ Jeune public surtout, pas seulement. Serge Boulier valide le design et les texte
 
 ## En attente
 Dessins, références, photos et crédits, vidéo, fiche technique, presse, calendrier, sites amis, adresse du formulaire, mentions légales, domaine (angle-doigt.fr souhaité), ancien domaine bouffoutheatre.com, budget de création et forfait.
+
+## Git
+@GIT.md
